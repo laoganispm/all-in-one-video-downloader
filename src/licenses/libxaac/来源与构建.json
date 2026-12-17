@@ -1,0 +1,8 @@
+{
+  "source": "https://codeload.github.com/ittiam-systems/libxaac/zip/refs/heads/main",
+  "archive_sha256": "37660af88c44c49d7d7b0dea7e9328117918a1f265ac5779e4efb8bf30e4f637",
+  "bytes": 6979891,
+  "scope": "随 Windows 便携包提供的本地解码辅助组件；仅处理未加密 xHE-AAC，不用于 DRM 解密。",
+  "binary_sha256": "121bee8e65bd4e4d635d4b1c1671971ff0ed57fb175ed2adfb9c08fcf948122a",
+  "build": "CMake + Ninja + GNU 16.2.0, Windows x64, target xaacdec, BUILD64=ON"
+}

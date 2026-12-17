@@ -1,0 +1,5 @@
+{
+  "version": "1.58.2",
+  "source": "现有REA安装所用playwright-core，未升级；只使用本机Edge，不下载浏览器",
+  "package_json_sha256": "16a25dbd7368a87af8b58a45c6216b9cec5a91a72cf704533344701997ebde22"
+}

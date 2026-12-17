@@ -1,0 +1,9 @@
+# 保留锁定清单与源码快照中的精确字节，不自动改写换行
+* -text
+*.py diff
+*.md diff
+*.json diff
+*.yml diff
+*.png -diff
+*.ico -diff
+*.wav -diff
